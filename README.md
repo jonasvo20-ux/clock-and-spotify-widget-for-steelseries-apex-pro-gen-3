@@ -1,0 +1,1 @@
+this is a really cool widget for your steelseries apex 3 pro keyboard it adds a nice idle clock instead of the steelseries logo and connects to your spotify YOU NEED SPOTIFY INSTALLED on windows for it to work yes i know linux version is dropping soon dont hate me thank youuu star if you like it and yes the readme looks plain but that is because this aint vibecoded slop :D
