@@ -1,0 +1,6 @@
+# Lets the logged-in user write to the OLEDs without root.
+# Must be named 70-: the uaccess tag is only acted on by 73-seat-late.rules.
+# Apex Pro Gen 3 keyboard (wired)
+KERNEL=="hidraw*", ATTRS{idVendor}=="1038", ATTRS{idProduct}=="1640", TAG+="uaccess"
+# Arctis Nova Pro Wireless base station
+KERNEL=="hidraw*", ATTRS{idVendor}=="1038", ATTRS{idProduct}=="12e0", TAG+="uaccess"
